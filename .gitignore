@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Kaggle credentials — never commit
+kaggle.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Dataset (too large for git — download from Kaggle)
+hurricane_dataset/
+*.zip
